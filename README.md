@@ -1,2 +1,2 @@
 - check_disk.sh — проверка дискового пространства
-- check_memory.sh — проверка памяти
+- check_memory.sh — проверка памяти 1
