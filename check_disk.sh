@@ -9,3 +9,4 @@ else
     echo "OK: Диск заполнен на ${USAGE}%"
 fi
 echo "Проверка выполнена: $(date)"
+THRESHOLD_CPU=70
