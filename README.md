@@ -2,3 +2,4 @@
 - check_memory.sh — проверка памяти 1
 «## Автор: Abdurasul»
 ## Лицензия: MIT
+- check_cpu.sh — проверка загрузки CPU
